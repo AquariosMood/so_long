@@ -96,6 +96,7 @@ La sortie ne s'active qu'après collection de tous les collectibles
 Le jeu affiche le nombre de mouvements effectués
 
 📁 Structure du Projet
+```
 text
 so_long/
 ├── src/           # Code source
@@ -104,4 +105,5 @@ so_long/
 ├── map/           # Fichiers de carte .ber
 ├── Makefile       # Système de compilation
 └── README.md      # Documentation
+```
 Ce projet offre une introduction complète à la création de jeux 2D et sert de base pour des projets graphiques plus complexes dans le cursus 42.
